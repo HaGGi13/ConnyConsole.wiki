@@ -1,16 +1,6 @@
-# Welcome to the ConnyConsole wiki
+**Welcome to the ConnyConsole wiki**
 
 ConnyConsole is a console CLI project that uses `System.CommandLine` from Microsoft for argument parsing to collect some experience with this library.
-
-## Table of content
-
-- [ConnyConsole](#connyconsole)
-    - [Table of content](#table-of-content)
-    - [Features](#features)
-        - [Business code](#business-code)
-        - [Test code](#test-code)
-        - [Pipeline](#pipeline)
-    - [References/documentation:](#referencesdocumentation)
 
 ## Features
 
