@@ -1,29 +1,6 @@
 **Welcome to the ConnyConsole wiki**
 
-[![Build and analyze][50]][70]
-[![Quality Gate Status][51]][71]
-
-<h1>ConnyConsole</h1>
-
 ConnyConsole is a console CLI project that uses `System.CommandLine` from Microsoft for argument parsing to collect some experience with this library.
-
-<h2>Table of content</h2>
-
-- [Features](#features)
-  - [Generic Host \& Dependency Injection](#generic-host--dependency-injection)
-  - [Structured Logging with Serilog](#structured-logging-with-serilog)
-  - [Cancellation \& Lifecycle Management](#cancellation--lifecycle-management)
-  - [Multi-Level Layered Configuration](#multi-level-layered-configuration)
-    - [Architecture Goals](#architecture-goals)
-    - [Hierarchy \& File Path Mapping](#hierarchy--file-path-mapping)
-    - [Configuration load and override flow](#configuration-load-and-override-flow)
-  - [Configuration Schema \& Validation](#configuration-schema--validation)
-    - [Configuration duration parsing](#configuration-duration-parsing)
-  - [Testability](#testability)
-- [Development](#development)
-  - [Test implementation](#test-implementation)
-  - [Pipeline](#pipeline)
-- [References/documentation](#referencesdocumentation)
 
 # Features
 
